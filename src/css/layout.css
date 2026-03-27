@@ -46,7 +46,6 @@
   color: var(--background);
   margin-top: auto;
   text-align: center;
-  font-size: 14px;
 }
 
 .social-icons {
@@ -59,6 +58,34 @@
 
 .social-icons__item {}
 
+.social-icons__link {
+  width: 38px;
+}
+
 .footer__copyright {
   font-size: 16px;
+}
+
+@media (width <=992px) {
+  .logo {
+    font-size: 20px;
+  }
+}
+
+@media (width <=768px) {
+  .nav__list {
+    display: none;
+  }
+
+  .footer {
+    padding: 40px 0;
+  }
+
+  .social-icons__link {
+    width: 32px;
+  }
+
+  .footer__copyright {
+    font-size: 14px;
+  }
 }
