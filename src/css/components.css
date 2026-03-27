@@ -1,0 +1,19 @@
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.btn:hover {
+  opacity: 85%;
+}
+
+.btn:active {
+  position: relative;
+  top: 1px;
+}
