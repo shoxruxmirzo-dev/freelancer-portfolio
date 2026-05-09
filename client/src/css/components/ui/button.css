@@ -1,0 +1,47 @@
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.btn:hover {
+  opacity: 85%;
+}
+
+.btn:active {
+  position: relative;
+  top: 1px;
+}
+
+.btn-outline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 20px;
+  background: var(--background);
+  color: var(--foreground);
+  border: 1px solid var(--foreground);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
+
+@media (width <=992px) {
+  .btn {
+    padding: 8px 16px;
+  }
+
+  .btn-outline {
+    padding: 8px 16px;
+  }
+}

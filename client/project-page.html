@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./src/assets/img/icons/html5.svg" />
+    <link rel="stylesheet" href="./src/css/index.css" />
+    <title>Project Page</title>
+  </head>
+  <body>
+    <div class="root">
+      <!-- Header -->
+      <header class="header">
+        <div class="container-wrapper">
+          <nav class="nav">
+            <a href="index.html" class="logo"><b>Freelancer</b> portfolio</a>
+            <ul class="nav__list">
+              <li class="nav__list-item">
+                <a href="index.html" class="nav__list-link">Projects</a>
+              </li>
+              <li class="nav__list-item">
+                <a href="skills.html" class="nav__list-link">Skills</a>
+              </li>
+              <li class="nav__list-item">
+                <a href="contacts.html" class="nav__list-link">Contacts</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Mobile nav -->
+          <div class="mobile-navigation">
+            <label for="menu-toggler-id" class="mobile-navigation__open">
+              <svg
+                class="mobile-navigation__burger"
+                width="33"
+                height="20"
+                viewBox="0 0 33 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect width="33" height="3.83721" fill="white" />
+                <rect y="7.67383" width="33" height="3.83721" fill="white" />
+                <rect y="15.3496" width="33" height="3.83721" fill="white" />
+              </svg>
+            </label>
+            <input
+              type="checkbox"
+              name="toggler"
+              id="menu-toggler-id"
+              class="mobile-navigation__toggler"
+            />
+
+            <nav class="mobile-navigation__menu">
+              <ul class="mobile-navigation__list">
+                <li class="mobile-navigation__item">
+                  <a href="/index.html#projects" class="mobile-navigation__link">Projects</a>
+                </li>
+                <li class="mobile-navigation__item">
+                  <a href="/skills.html" class="mobile-navigation__link">Skills</a>
+                </li>
+                <li class="mobile-navigation__item">
+                  <a href="/contacts.html" class="mobile-navigation__link">Contacts</a>
+                </li>
+              </ul>
+
+              <label for="menu-toggler-id" class="mobile-navigation__close">
+                <svg
+                  class="mobile-navigation__cross"
+                  width="23"
+                  height="23"
+                  viewBox="0 0 23 23"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="2.68701"
+                    width="27.3715"
+                    height="3.8"
+                    transform="rotate(45 2.68701 0)"
+                    fill="black"
+                  />
+                  <rect
+                    x="0.831055"
+                    y="19.5566"
+                    width="27.3715"
+                    height="3.8"
+                    transform="rotate(-45 0.831055 19.5566)"
+                    fill="black"
+                  />
+                </svg>
+              </label>
+            </nav>
+          </div>
+        </div>
+      </header>
+
+      <!-- main -->
+      <main>
+        <section class="project-details">
+          <div class="container-wrapper">
+            <div class="project-details__wrapper">
+              <h1 class="section__title">Gaming streaming portal</h1>
+              <img
+                src="./src/assets/img/images/01-big.jpg"
+                alt="Image"
+                class="project-details__cover"
+              />
+              <div class="project-details__desc">
+                <p>Skills: React, Node.js, MongoDB</p>
+              </div>
+
+              <a href="#!" class="btn-outline">
+                <img src="./src/assets/img/icons/github_black.svg" alt="Icon GitHub" />
+                GitHub repo
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container-wrapper">
+          <ul class="social-icons">
+            <li class="social-icons__item">
+              <a href="#!"
+                ><img src="./src/assets/img/icons/vk.svg" alt="link" class="social-icons__link"
+              /></a>
+            </li>
+            <li class="social-icons__item">
+              <a href="#!"
+                ><img
+                  src="./src/assets/img/icons/instagram.svg"
+                  alt="link"
+                  class="social-icons__link"
+              /></a>
+            </li>
+            <li class="social-icons__item">
+              <a href="#!"
+                ><img
+                  src="./src/assets/img/icons/twitter.svg"
+                  alt="link"
+                  class="social-icons__link"
+              /></a>
+            </li>
+            <li class="social-icons__item">
+              <a href="#!"
+                ><img src="./src/assets/img/icons/github.svg" alt="link" class="social-icons__link"
+              /></a>
+            </li>
+            <li class="social-icons__item">
+              <a href="#!"
+                ><img
+                  src="./src/assets/img/icons/linkedin.svg"
+                  alt="link"
+                  class="social-icons__link"
+              /></a>
+            </li>
+          </ul>
+          <p class="footer__copyright">© 2022 frontend-dev.com</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
