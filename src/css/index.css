@@ -4,8 +4,15 @@
 @import "./base/global.css";
 
 /* All styles */
-@import url('layout.css');
-@import url('components.css');
-@import url('pages/home.css');
+@import url('components/ui/button.css');
+@import url('components/ui/section_title.css');
+@import url('components/ui/blog.css');
+@import url('components/header.css');
+@import url('components/footer.css');
+@import url('components/hero.css');
+@import url('components/projects.css');
+@import url('components/mob-nav.css');
+
+@import url('pages/project-details.css');
 @import url('pages/skills.css');
 @import url('pages/contacts.css');

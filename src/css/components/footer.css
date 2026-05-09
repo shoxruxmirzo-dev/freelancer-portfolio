@@ -1,0 +1,41 @@
+.footer {
+  padding: 50px 0;
+  background-color: var(--foreground);
+  color: var(--background);
+  margin-top: auto;
+  text-align: center;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 27px;
+}
+
+.social-icons__item {}
+
+.social-icons__link {
+  width: 38px;
+}
+
+.footer__copyright {
+  font-size: 16px;
+}
+
+
+
+@media (width <=768px) {
+  .footer {
+    padding: 40px 0;
+  }
+
+  .social-icons__link {
+    width: 32px;
+  }
+
+  .footer__copyright {
+    font-size: 14px;
+  }
+}

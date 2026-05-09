@@ -1,11 +1,15 @@
-.about {
-  background-color: var(--background);
-  color: var(--foreground);
-  text-align: center;
-  padding: 6rem 2rem;
+.skills {
+  padding-top: 70px;
 }
 
-.about h1 {
-  margin-bottom: 1rem;
-  font-size: 2rem;
+.skills__wrapper {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.skills-content {
+  margin-top: -30px;
 }
